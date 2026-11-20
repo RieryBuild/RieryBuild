@@ -13,6 +13,7 @@ Prinsipnya: satu file kalau bisa, nol dependensi kalau bisa, yang penting jalan 
 | [bnb-gas-watch](https://github.com/RieryBuild/bnb-gas-watch) | Cek gas BSC live + estimasi biaya transaksi dalam BNB & rupiah |
 | [wita-time](https://github.com/RieryBuild/wita-time) | Konversi zona waktu Indonesia WIB / WITA / WIT — library + CLI tanpa dependensi |
 | [bsc-mint-lane-auditor](https://github.com/RieryBuild/bsc-mint-lane-auditor) | Audit jalur free-mint BSC: scan selector di bytecode, cek harga & supply, sim value-0 — verdict sebelum lo ape |
+| [wallet-safety-sweep](https://github.com/RieryBuild/wallet-safety-sweep) | Sweep keamanan wallet EVM: deteksi delegasi EIP-7702, cek saldo & allowance ke spender terkenal — skor + cara revoke |
 
 ## 🛠️ Lagi sering pakai
 
