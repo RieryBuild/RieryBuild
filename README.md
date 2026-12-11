@@ -15,6 +15,7 @@ Prinsipnya: satu file kalau bisa, nol dependensi kalau bisa, yang penting jalan 
 | [bsc-mint-lane-auditor](https://github.com/RieryBuild/bsc-mint-lane-auditor) | Audit jalur free-mint BSC: scan selector di bytecode, cek harga & supply, sim value-0 — verdict sebelum lo ape |
 | [wallet-safety-sweep](https://github.com/RieryBuild/wallet-safety-sweep) | Sweep keamanan wallet EVM: deteksi delegasi EIP-7702, cek saldo & allowance ke spender terkenal — skor + cara revoke |
 | [real-exit-value](https://github.com/RieryBuild/real-exit-value) | Cek berapa duit yang beneran cair kalau jual semua isi tas lewat pool V2/V3 — paper value vs real exit + verdict |
+| [proxy-upgrade-inspector](https://github.com/RieryBuild/proxy-upgrade-inspector) | Cek apakah kontrak EVM itu proxy & siapa yang bisa ganti logikanya — EIP-1967, UUPS, Beacon, Diamond, plus slot ZeppelinOS lama yang sering kelewat (USDC ternyata upgradeable) |
 
 ## 🛠️ Lagi sering pakai
 
