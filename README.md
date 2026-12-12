@@ -1,31 +1,58 @@
-# Halo, gue Riery 👋
+# Riery
 
-Builder kecil-kecilan dari Indonesia. Suka bikin tool yang simpel tapi kepake —
-terutama seputar **Web3/BSC**, **otomasi browser**, dan **utilitas sehari-hari**.
-Prinsipnya: satu file kalau bisa, nol dependensi kalau bisa, yang penting jalan dan jelas.
+Independent builder from Indonesia. I ship small, dependency-free CLI tools for
+EVM and BSC users: the checks you run before you ape, before you sign, and
+before you sell.
 
-## 🚀 Projek
+One file when possible. Zero dependencies when possible. Every tool is tested
+and verified against live contracts, with real examples in its README.
 
-| Projek | Buat apa |
-|---|---|
-| [inject-js-tool](https://github.com/RieryBuild/inject-js-tool) | Inject JavaScript ke website lewat Chrome (Puppeteer) — ada CLI + GUI ramah buat orang awam |
-| [fcfs-countdown](https://github.com/RieryBuild/fcfs-countdown) | Countdown jadwal mint/claim FCFS — beep + badge LIVE pas jam buka |
-| [bnb-gas-watch](https://github.com/RieryBuild/bnb-gas-watch) | Cek gas BSC live + estimasi biaya transaksi dalam BNB & rupiah |
-| [wita-time](https://github.com/RieryBuild/wita-time) | Konversi zona waktu Indonesia WIB / WITA / WIT — library + CLI tanpa dependensi |
-| [bsc-mint-lane-auditor](https://github.com/RieryBuild/bsc-mint-lane-auditor) | Audit jalur free-mint BSC: scan selector di bytecode, cek harga & supply, sim value-0 — verdict sebelum lo ape |
-| [wallet-safety-sweep](https://github.com/RieryBuild/wallet-safety-sweep) | Sweep keamanan wallet EVM: deteksi delegasi EIP-7702, cek saldo & allowance ke spender terkenal — skor + cara revoke |
-| [real-exit-value](https://github.com/RieryBuild/real-exit-value) | Cek berapa duit yang beneran cair kalau jual semua isi tas lewat pool V2/V3 — paper value vs real exit + verdict |
-| [proxy-upgrade-inspector](https://github.com/RieryBuild/proxy-upgrade-inspector) | Cek apakah kontrak EVM itu proxy & siapa yang bisa ganti logikanya — EIP-1967, UUPS, Beacon, Diamond, plus slot ZeppelinOS lama yang sering kelewat (USDC ternyata upgradeable) |
+## Before you ape a contract
 
-## 🛠️ Lagi sering pakai
+- **[proxy-upgrade-inspector](https://github.com/RieryBuild/proxy-upgrade-inspector)**:
+  check if an EVM smart contract is an upgradeable proxy, and who can change
+  its logic. Covers EIP-1967, UUPS, Transparent, Beacon, EIP-1167 and Diamond
+  proxies, plus the pre-EIP-1967 ZeppelinOS slots most proxy detectors miss.
+  USDC is upgradeable. This tool proves it.
+- **[bsc-mint-lane-auditor](https://github.com/RieryBuild/bsc-mint-lane-auditor)**:
+  probe a BSC contract's free mint lanes before you mint. Bytecode selector
+  scan, price and supply getters, value-0 simulation, clear verdict.
 
-`JavaScript` `Node.js` `Puppeteer` `Web3 / EVM` `BSC` `HTML/CSS` `Git`
+## Before you sign with your wallet
 
-## 📌 Cara gue kerja
+- **[wallet-safety-sweep](https://github.com/RieryBuild/wallet-safety-sweep)**:
+  read-only EVM wallet safety check. Detects EIP-7702 delegation, lists token
+  balances and allowances to known spenders (Permit2, DEX routers, Seaport),
+  then scores your wallet and gives a revoke fix for every finding.
 
-- Bikin kecil dulu, pastiin jalan, baru ditambahin
-- README harus bikin orang langsung paham cara pakainya
-- Tool yang bagus itu yang dipakai beneran, bukan yang paling ribet
+## Before you sell
+
+- **[real-exit-value](https://github.com/RieryBuild/real-exit-value)**:
+  simulate selling your full bag through a Uniswap or PancakeSwap V2/V3 pool
+  and compare the real exit value against the paper value, price impact and
+  slippage included. V3 math verified to the wei against on-chain QuoterV2.
+
+## Everyday helpers
+
+- **[inject-js-tool](https://github.com/RieryBuild/inject-js-tool)**: inject
+  JavaScript into any website through Chrome (Puppeteer), CLI plus a friendly GUI.
+- **[fcfs-countdown](https://github.com/RieryBuild/fcfs-countdown)**: countdown
+  timer for FCFS mint and claim schedules, beep plus LIVE badge at zero.
+- **[bnb-gas-watch](https://github.com/RieryBuild/bnb-gas-watch)**: live BSC gas
+  price tracker with transaction cost estimates in BNB and IDR.
+- **[wita-time](https://github.com/RieryBuild/wita-time)**: Indonesian timezone
+  converter (WIB / WITA / WIT), tiny library plus CLI, zero dependencies.
+
+## How I work
+
+- Small first, working first, then grow
+- Every README shows a real example you can run in one minute
+- A good tool is one people actually use, not the most complicated one
+
+## Stack
+
+`JavaScript` `Node.js` `Puppeteer` `EVM` `BSC / BNB Chain` `Ethereum`
 
 ---
-📍 Indonesia (WITA, UTC+8) · ✍️ Programming for fun, tools for real
+
+Indonesia (WITA, UTC+8) · X [@rieryoff](https://x.com/rieryoff) · Telegram @Riery0
