@@ -7,6 +7,14 @@ before you sell.
 One file when possible. Zero dependencies when possible. Every tool is tested
 and verified against live contracts, with real examples in its README.
 
+## Before you buy a token
+
+- **[honeypot-checker](https://github.com/RieryBuild/honeypot-checker)**:
+  check if a token is a honeypot before you buy. Simulates a real buy and
+  sell through the V2 router inside eth_call (BSC, Ethereum, Base), measures
+  the actual buy tax and sell tax, scans bytecode for owner powers, and
+  prints a SAFE / CAUTION / DANGER / HONEYPOT verdict.
+
 ## Before you ape a contract
 
 - **[proxy-upgrade-inspector](https://github.com/RieryBuild/proxy-upgrade-inspector)**:
