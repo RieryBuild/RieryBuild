@@ -40,6 +40,14 @@ and verified against live contracts, with real examples in its README.
   and compare the real exit value against the paper value, price impact and
   slippage included. V3 math verified to the wei against on-chain QuoterV2.
 
+## Agent tooling
+
+- **[skill-safety-checker](https://github.com/RieryBuild/skill-safety-checker)**:
+  check a Muse or agent skill before you install it. Static scan for remote
+  code execution, credential access, exfiltration, prompt injection and
+  supply-chain risks, with a SAFE / CAUTION / DANGER verdict. Ships as a
+  Muse skill plus a zero-dependency CLI.
+
 ## Everyday helpers
 
 - **[inject-js-tool](https://github.com/RieryBuild/inject-js-tool)**: inject
