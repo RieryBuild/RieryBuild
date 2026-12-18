@@ -28,6 +28,11 @@ and verified against live contracts, with real examples in its README.
 
 ## Before you sign with your wallet
 
+- **[calldata-decoder](https://github.com/RieryBuild/calldata-decoder)**:
+  decode EVM transaction calldata without an ABI before you sign. Built-in
+  signatures for ERC-20/721/1155, Permit2, Uniswap V2/V3 and multicall
+  (nested calls unpacked recursively), with loud warnings on unlimited
+  approvals and setApprovalForAll(true).
 - **[wallet-safety-sweep](https://github.com/RieryBuild/wallet-safety-sweep)**:
   read-only EVM wallet safety check. Detects EIP-7702 delegation, lists token
   balances and allowances to known spenders (Permit2, DEX routers, Seaport),
